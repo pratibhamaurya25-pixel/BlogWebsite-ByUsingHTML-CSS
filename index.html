@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Minimalist Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+      <nav class="navbar">
+        <div class="nav-logo">
+          <h1>Dev <span class="nav-title">Stack</span></h1>
+        </div>
+
+        <div class="navbar-heading">
+          <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Frontend</a></li>
+            <li><a href="#">Backend</a></li>
+            <li><a href="#newsletter">Get snippets</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container">
+        
+        <section class="blog-grid">
+            
+            <article class="post-card">
+                <div class="post-image" style="background-image: url('https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600'); background-size: cover; background-position: center;"></div>
+                <div class="post-content">
+                    <span class="category">Frontend</span>
+                    <h2>Mastering Next.js Server Components for Absolute Beginners</h2>
+                    <p>React Server Components are rewriting the rules of the web. Learn how shifting your component rendering from the client side over to the server can drastically slash your bundle sizes and pull down your Time to Interactive (TTI)...</p>
+                    <a href="#" class="read-more">Read Tutorial &rarr;</a>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image" style="background-image: url('https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?w=600'); background-size: cover; background-position: center;"></div>
+                <div class="post-content">
+                    <span class="category">CSS Architecture</span>
+                    <h2>Tailwind CSS vs. CSS Modules: Which Should You Choose?</h2>
+                    <p>The debate over how to style modern web applications is as fierce as ever. We benchmark inline utility classes against traditional scoped CSS styles across setup complexity, file build size, team maintainability, and developer velocity...</p>
+                    <a href="#" class="read-more">See Comparison &rarr;</a>
+                </div>
+            </article>
+
+            <article class="post-card">
+                <div class="post-image" style="background-image: url('https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=600'); background-size: cover; background-position: center;"></div>
+                <div class="post-content">
+                    <span class="category">Performance</span>
+                    <h2>Optimizing Core Web Vitals: How We Got a Perfect 100 on Lighthouse</h2>
+                    <p>Slow landing pages kill conversion rates. Step inside our technical optimization process where we walked through systematic image compression, font preloading strategies, and script-deferring techniques to hit maximum performance metrics...</p>
+                    <a href="#" class="read-more">Read More &rarr;</a>
+                </div>
+            </article>
+
+        </section>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>About The Author</h3>
+                <p>Hi! I'm a full-stack engineer and tech creator. I build open-source projects and write deep-dives on clean architecture, modern frameworks, and everyday productivity tools for developers.</p>
+            </div>
+        </aside>
+
+    </main>
+
+    <section id="newsletter" class="newsletter-section">
+        <h2>Level Up Your Dev Skills</h2>
+        <p>Subscribe to get curated code snippets, open-source project ideas, and practical development tutorials sent straight to your inbox every single week.</p>
+        <form class="signup-form">
+            <input type="email" placeholder="Enter your email address" required>
+            <button type="submit">Join Dev Feed</button>
+        </form>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <p>&copy; 2026 DevStack. All rights reserved.</p>
+        <p>Built with ❤️ semantic HTML & custom CSS grids.</p>
+      </div>
+    </footer>
+
+</body>
+</html>
